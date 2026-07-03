@@ -1,0 +1,24 @@
+DJI Mini 3 — 3D model attribution
+=================================
+
+This model and its textures are used under the Creative Commons
+Attribution 4.0 International license (CC BY 4.0).
+
+  Title:   "DJI Mini 3"
+  Author:  aurumjuda747 (https://sketchfab.com/aurumjuda747)
+  Source:  https://sketchfab.com/3d-models/dji-mini-3-350fcf878fb9484580dce8c5ae2aa4c1
+  License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+Changes made in this project:
+  - Rigged for animation (propellers / articulation); the original is
+    not rigged. See dji_mini_3_rigged.blend.
+  - Exported to FBX and imported into Unity (Assets/Prefabs/DJI_Mini_3.fbx).
+
+CC BY 4.0 requires attribution and an indication of changes; both are
+provided above. No endorsement by the original author is implied.
+
+NOTE: Verify this is the exact source model before publishing. The model was
+downloaded as an archive (source/*.glb) whose filename does not encode the
+Sketchfab page. The match is based on it being a DJI Mini 3, the Substance
+Painter texture naming, and this being the CC BY 4.0 DJI Mini 3 by this author.
+If it came from a different page/author, update this file accordingly.
