@@ -9,6 +9,10 @@ over WiFi and feeds live stick/wheel input into the sim.
 > controllers) over WiFi. See [`tools/dji-rc-bridge`](tools/dji-rc-bridge) for
 > the list of confirmed/likely-compatible hardware.
 
+![Drone Flight Trainer — a DJI Mini 3 flying a white-box practice course, with the live DJI RC telemetry HUD showing a connected controller and real-time stick/wheel axes](docs/screenshot.png)
+
+<p align="center"><em>Flying a practice course with live input from a connected DJI RC — the HUD shows the controller link and real-time stick/wheel values.</em></p>
+
 This project began as a mashup of two existing open-source projects and has since
 diverged substantially into its own thing — see [Credits](#credits--prior-work).
 
