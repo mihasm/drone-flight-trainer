@@ -50,6 +50,16 @@ Key in-sim controls (see `Assets/Scripts/` for the authoritative bindings):
 - **M** — switch maps (maps load additively via `MapManager`)
 - Gimbal camera: left wheel tilts, right wheel zooms
 
+### Gimbal & camera training
+
+The sim models the drone's **gimbal mechanics** and includes a dedicated
+**gimbal camera** so you can practice more than just flying the airframe. The
+gimbal tilts up and down and the lens zooms in real time — driven by the
+controller wheels (left wheel = gimbal tilt, right wheel = zoom) — so you can
+rehearse cinematic **passes** where you fly a line while simultaneously craning
+the gimbal up/down and pushing or pulling zoom, building the coordination those
+moves need before attempting them on the real aircraft.
+
 ## Controller input
 
 Two independent paths read the DJI RC:
